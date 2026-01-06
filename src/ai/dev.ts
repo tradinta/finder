@@ -1,1 +1,5 @@
-// Flows will be imported for their side effects in this file.
+import { config } from 'dotenv';
+config();
+
+import '@/ai/flows/get-property-recommendations.ts';
+import '@/ai/flows/recommend-furniture-from-image.ts';

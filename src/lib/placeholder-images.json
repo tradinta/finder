@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "listing-1",
+      "description": "Executive bedsitter with modern interior.",
+      "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YXBhcnRtZW50JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzY3NjM5MjA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "apartment interior"
+    },
+    {
+      "id": "listing-2",
+      "description": "Modern 1 bedroom apartment in Kilimani.",
+      "imageUrl": "https://images.unsplash.com/photo-1724582586529-62622e50c0b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjBsaXZpbmclMjByb29tfGVufDB8fHx8MTc2NzY3MDgzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern living room"
+    },
+    {
+      "id": "listing-3",
+      "description": "Cozy single room in Madaraka.",
+      "imageUrl": "https://images.unsplash.com/photo-1630389715052-983a8e31faa6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb3p5JTIwcm9vbXxlbnwwfHx8fDE3Njc2MjYwNzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cozy room"
+    },
+    {
+      "id": "listing-4",
+      "description": "Double room apartment in Bamburi.",
+      "imageUrl": "https://images.unsplash.com/photo-1593853741980-42281bb3a872?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxicmlnaHQlMjBhcGFydG1lbnR8ZW58MHx8fHwxNzY3NzAwMjc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bright apartment"
+    },
+    {
+      "id": "listing-5",
+      "description": "Spacious SQ in Ruaka.",
+      "imageUrl": "https://images.unsplash.com/photo-1721932423849-e9033192b190?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzcGFjaW91cyUyMHJvb218ZW58MHx8fHwxNzY3NjE4Njc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spacious room"
+    },
+    {
+      "id": "listing-6",
+      "description": "Studio loft near Kahawa.",
+      "imageUrl": "https://images.unsplash.com/photo-1741099443106-ee5b6d0c8552?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsb2Z0JTIwYXBhcnRtZW50fGVufDB8fHx8MTc2NzYxMjU4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "loft apartment"
+    }
+  ]
 }
